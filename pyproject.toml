@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wellbeing-journal-analytics"
+version = "0.1.0"
+description = "Standard-library-only wellbeing journal analytics: entries, habits, goals, trends, correlations, streaks and reporting"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+wellbeing-journal = "wellbeing_journal_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["wellbeing_journal_analytics"]
