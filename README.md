@@ -52,7 +52,7 @@ with the Python standard library only; your journal never leaves your machine.
 Requires Python 3.10+. No third-party dependencies.
 
 ```bash
-cd project99-wellbeing-journal-analytics
+cd wellbeing-journal-analytics
 
 # Create a journal and add entries
 python -m wellbeing_journal_analytics --db journal.json init
@@ -164,4 +164,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Wellbeing Journal Analytics repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=wellbeing-journal-analytics&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
